@@ -1,0 +1,23 @@
+ROUTESENSE TASK 6 - FINAL VALIDATION REPORT
+====================================================
+[PASS] Source files unchanged (SHA-256)
+[PASS] Task 5 workbook available for direct comparison
+[PASS] Task 5 vs Task 6 eligible count matches (98)
+[PASS] Task 5 vs Task 6 Mean Signed Error matches (np.isclose)
+[PASS] Task 5 vs Task 6 MAE matches (np.isclose)
+[PASS] Task 5 vs Task 6 RMSE matches (np.isclose)
+[PASS] Task 5 vs Task 6 error-direction counts match
+[PASS] Test 1 changed only DEL-001 estimate (18 -> 15 min)
+[PASS] Test 1 actual arrival & duration unchanged
+[PASS] Test 2 converted 1,200 sec to exactly 20.0 min
+[PASS] Test 2 metrics identical to baseline (Mean Signed Error, MAE, RMSE)
+[PASS] Test 3 raw message rows increased by exactly 1
+[PASS] Test 3 unique messages preserved
+[PASS] Test 3 exact duplicate detected (1)
+[PASS] Test 3 no new delivery created
+[PASS] All 3 experimental Excel workbooks exist
+[PASS] Consolidated workbook has all 7 required sheets
+[PASS] Comparison chart PNG exists
+[PASS] Task5_Task6_Baseline_Comparison.txt exists
+
+TOTAL: 19 PASSED, 0 FAILED

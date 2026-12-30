@@ -1,0 +1,6 @@
+ROUTESENSE TASK 4 - SOURCE FILE SHA-256 INTEGRITY CHECK
+============================================================
+RouteSense_Task1_Deliveries.xlsx | BEFORE=460529c4176ddbd77366242e2b29fee5266414e8e706696147614018f727fafb | AFTER=460529c4176ddbd77366242e2b29fee5266414e8e706696147614018f727fafb | MATCH=True
+RouteSense_Task2_Complete-v2.xlsx | BEFORE=3941adbf165e3ef943e698ffd97d0087dde0ee042bff522fba97b9f3c221fff9 | AFTER=3941adbf165e3ef943e698ffd97d0087dde0ee042bff522fba97b9f3c221fff9 | MATCH=True
+RouteSense_Task3_Investigation_Report.xlsx | BEFORE=713d77b8c08068ff9345da35bdbbfd78df63ec3f92921f240187450c06b443ff | AFTER=713d77b8c08068ff9345da35bdbbfd78df63ec3f92921f240187450c06b443ff | MATCH=True
+RouteSense_Task3_Issue_Manifest.xlsx | BEFORE=f804ac38bcfe7287b8d9ced253f8c4bddaa2da424faea8b46487296338bf7382 | AFTER=f804ac38bcfe7287b8d9ced253f8c4bddaa2da424faea8b46487296338bf7382 | MATCH=True

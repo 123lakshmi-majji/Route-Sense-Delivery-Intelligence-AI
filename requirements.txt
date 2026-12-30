@@ -1,0 +1,15 @@
+# RouteSense - AI-Powered Delivery Intelligence System
+
+# Data processing
+pandas
+numpy
+
+# Excel file handling
+openpyxl
+
+# Data visualization
+matplotlib
+
+# Jupyter Notebook support
+notebook
+ipykernel

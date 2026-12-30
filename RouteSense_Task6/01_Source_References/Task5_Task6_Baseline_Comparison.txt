@@ -1,0 +1,24 @@
+ROUTESENSE TASK 6 - TASK 5 VS TASK 6 BASELINE COMPARISON
+==============================================================
+Compared directly against RouteSense_Task5_Estimate_Accuracy.xlsx (sheet: Trip_Annotations).
+
+Standardized Formula (Both Task 5 and Task 6):
+  Signed Error   = Actual Duration - Estimated Duration
+  Absolute Error = ABS(Signed Error)
+  MSE            = MEAN(Signed Error ^ 2)
+  RMSE           = SQRT(MSE)
+
+                               Metric  Task5_Actual_Minus_Est  Task6_Actual_Minus_Est  Match
+        Eligible completed deliveries                 98.0000                 98.0000   True
+              Mean signed error (min)                 -3.3980                 -3.3980   True
+            Median signed error (min)                 -3.0000                 -3.0000   True
+       Mean absolute error (MAE, min)                  5.9082                  5.9082   True
+      Mean squared error (MSE, min^2)                 62.8673                 62.8673   True
+                           RMSE (min)                  7.9289                  7.9289   True
+   Overestimated (Too Much Time, < 0)                 60.0000                 60.0000   True
+Underestimated (Too Little Time, > 0)                 33.0000                 33.0000   True
+                Exact estimate (== 0)                  5.0000                  5.0000   True
+
+Interpretation:
+  Negative Mean Signed Error means deliveries arrived EARLIER than estimated on average.
+  Both tasks apply identical eligibility criteria and formulas.

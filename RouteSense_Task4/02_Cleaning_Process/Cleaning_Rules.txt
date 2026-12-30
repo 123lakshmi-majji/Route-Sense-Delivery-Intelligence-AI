@@ -1,0 +1,54 @@
+ROUTESENSE – TASK 4: DATA CLEANING RULES
+Generated: 2026-12-30 18:59:22
+Source Folder: Datasets/
+Source Workbook: RouteSense_Task1_Deliveries.xlsx (sheet: Deliveries)
+Supporting Sources: RouteSense_Task2_Complete-v2.xlsx, RouteSense_Task3_Investigation_Report.xlsx, RouteSense_Task3_Issue_Manifest.xlsx
+
+1. MISSING-VALUE HANDLING
+   - Never fabricate or impute missing arrival times, durations, or other factual values.
+   - Preserve unknown arrival times for unfinished/in-transit deliveries as missing/unknown.
+   - Completed deliveries missing an actual arrival timestamp are retained and flagged as Unresolved.
+
+2. DUPLICATE IDENTIFICATION
+   - Exact duplicates across all columns are Set Aside (not silently deleted) and documented in Record_Disposition.
+   - Duplicate Record IDs with conflicting values are Set Aside as Unverified pending source-system check.
+
+3. INVALID TIMESTAMPS
+   - Parseable timestamps are standardized to ISO format (YYYY-MM-DD HH:MM:SS) without altering the underlying moment.
+   - Unparseable timestamps are NOT guessed or modified; the record is Set Aside and marked Unresolved.
+
+4. DELIVERY DURATION VALIDATION
+   - Elapsed duration is computed as (actual arrival - start/dispatch timestamp) in minutes where both are valid.
+   - Computed durations are compared against recorded durations and Task 2 ETA values where available.
+
+5. ETA VALIDATION
+   - Task 2 ETA records are used strictly as cross-check evidence.
+   - Predicted ETA values are NEVER copied into actual arrival time fields.
+
+6. UNUSUALLY LONG JOURNEYS
+   - Identified via the IQR upper fence (Q3 + 1.5 * IQR) on valid positive durations (79.75 min).
+   - Unusually long journeys are NEVER automatically deleted; they are retained and flagged as Unresolved for operational review.
+
+7. NEGATIVE OR IMPOSSIBLE DURATIONS
+   - Any record with negative elapsed duration (arrival before start) or negative recorded duration is Set Aside and marked Unresolved.
+   - No speculative timezone or AM/PM corrections are applied without confirming evidence.
+
+8. COMPLETED DELIVERY VALIDATION
+   - Placed in Completed_Deliveries if status indicates Completed/Delivered (or valid arrival exists when status is blank).
+   - If a completed delivery also has a data-quality issue (e.g., Task 3 flag or outlier duration), it remains in Completed_Deliveries AND appears in Unresolved_Records.
+
+9. UNFINISHED DELIVERY HANDLING
+   - In-transit / pending / active / open deliveries are retained in Cleaned_Deliveries and Unfinished_Deliveries.
+   - Unknown arrival times remain blank/missing.
+
+10. CANCELLED DELIVERY HANDLING
+    - Cancelled deliveries are retained in Cleaned_Deliveries and separated into Cancelled_Deliveries.
+
+11. UNRESOLVED RECORD HANDLING
+    - Unresolved is an investigation category, NOT a mutually exclusive delivery status.
+    - Every record with a Task 3 issue flag, invalid timestamp, negative duration, missing completed arrival, duplicate conflict, or unusually long journey is tracked in Unresolved_Records.
+
+12. RECORD RETENTION & EXCLUSION CRITERIA
+    - Original files are NEVER modified or overwritten (verified with SHA-256 before and after execution).
+    - Every original record receives a disposition in Record_Disposition: Keep, Correct, or Set Aside.
+    - Traceability is preserved via Original_Record_ID and Cleaned_Record_ID.
