@@ -67,6 +67,16 @@ RouteSense investigates these questions through data generation, ETA tracking, d
 ### 📄 Research Paper
 [View RouteSense – Research Paper](Research_Paper/RouteSense_Research_Paper.pdf)
 
+### 🎥 3. Project Explanation Video
+Watch the complete RouteSense project explanation and demonstration.
+
+[Watch Project Video](https://drive.google.com/file/d/1reaIYt6_QTFsBH7DdxyBGNPmhLru1XAu/view?usp=sharing)
+
+### 📝 4. Final Recommendation Report
+Access the final Task 7 recommendation report, including project findings, analysis, sensitivity testing, limitations and recommendations.
+
+[View Final Project Report](https://drive.google.com/file/d/1yTVCbCS9u5_aigJZva7OvxqppuQhmXpu/view?usp=sharing)
+
 
 ## 📂 4. Project Structure
 
