@@ -58,6 +58,16 @@ RouteSense investigates these questions through data generation, ETA tracking, d
 **Dataset Format:** Microsoft Excel (.xlsx)  
 **Analysis Approach:** Data-driven investigation, validation, statistical analysis, and sensitivity testing.
 
+
+## 📚 Project Documentation
+
+### 📊 Project Presentation
+[View RouteSense – Project PPT](https://docs.google.com/presentation/d/1BGfiWn90qRa81pPbj7adnwzVpmZaXoU4/edit?usp=sharing)
+
+### 📄 Research Paper
+[View RouteSense – Research Paper](Research_Paper/RouteSense_Research_Paper.pdf)
+
+
 ## 📂 4. Project Structure
 
 ```text
